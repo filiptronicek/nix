@@ -77,6 +77,7 @@
       "microsoft-openjdk@21"
       "omnissa-horizon-client"
       "cyberduck"
+      "nextcloud"
 
       "vlc"
       "handbrake-app"
