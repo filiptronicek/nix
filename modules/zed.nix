@@ -9,6 +9,7 @@
       "lua"
       "php"
       "git-firefly"
+      "docker"
 
       "github-theme"
     ];
