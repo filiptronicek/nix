@@ -54,5 +54,5 @@ hs.hotkey.bind(hyper, "r", function()
 end)
 
 hs.hotkey.bind(hyper, "s", function()
-  hs.urlevent.openURL("cleanshot://capture-area")
+  hs.urlevent.openURL("cleanshot://record-screen")
 end)
