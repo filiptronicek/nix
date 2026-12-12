@@ -11,6 +11,10 @@
       "git-firefly"
       "docker"
 
+      # interclip
+      "emmet"
+      "scss"
+
       "github-theme"
     ];
 
