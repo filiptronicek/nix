@@ -273,6 +273,7 @@
               ./modules/hammerspoon.nix
               ./modules/obsidian.nix
               ./modules/zed.nix
+              ./modules/codex.nix
             ];
 
             home.file."Library/Fonts/Ultra-Regular.ttf".source = pkgs.fetchurl {
