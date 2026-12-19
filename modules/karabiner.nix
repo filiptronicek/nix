@@ -32,7 +32,7 @@
               ];
             }
             {
-              description = "CleanShot: Cmd+Shift+3 captures screen, Cmd+Shift+4 captures area";
+              description = "CleanShot: Cmd+Shift+3 captures screen, Cmd+Shift+4 captures area, Cmd+Shift+5 captures window";
               manipulators =
                 map (binding: {
                   type = "basic";
@@ -58,6 +58,10 @@
                   {
                     key = "4";
                     action = "capture-area";
+                  }
+                  {
+                    key = "5";
+                    action = "capture-window";
                   }
                 ];
             }
